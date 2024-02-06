@@ -1,21 +1,21 @@
 Welcome to the Potentiometer_Calibration wiki!
-# About this Project
-# Components Needed
-`<ul>
+<h1>About this Project</h1>
+<h1>Components Needed</h1>
+<ul>
 <li>Arduino Uno Rev3</li>
 <p>Optional (depending on what type of Potentiometer is being calculated):</p>
 <li>10k Linear Rotary Potentiometer</li>
 <li>Linear Sliding Potentiometer</li>
-</ul>`
-# How to Set Up Physical Circuit
-# How to Run/Compile Code
-# Demo
-# Resources
+</ul>
+<h1>How to Set Up Physical Circuit</h1>
+<h1>How to Run/Compile Code</h1>
+<h1>Demo</h1>
+<h1>Resources</h1>
 ### Datasheet for Rotary Potentiometer: 
 ### Datasheet for Sliding Potentiometer:
-`<br>Sliding Potentiometer / Arduino Tutorial #23: https://www.youtube.com/watch?v=6Vo4VcylGMk</br>
+<br>Sliding Potentiometer / Arduino Tutorial #23: https://www.youtube.com/watch?v=6Vo4VcylGMk</br>
 <br>What to Order if I am going logarithmic: https://www.amazon.com/dp/B01CZVZ16O/ref=sspa_dk_detail_1?psc=1&pd_rd_i=B01CZVZ16O&pd_rd_w=p8xgV&content-id=amzn1.sym.d81b167d-1f9e-48b6-87d8-8aa5e473ea8c&pf_rd_p=d81b167d-1f9e-48b6-87d8-8aa5e473ea8c&pf_rd_r=875HT4BQWBWX7EYTZDJJ&pd_rd_wg=rnJFj&pd_rd_r=6d6b26f0-cdfe-4aed-b54c-c79875f82509&s=hi&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM</br>
 <br>What to order if I am going linear: ???</br>
 <br> Calibration Library for Arduino: https://www.arduino.cc/en/Tutorial/BuiltInExamples/Calibration </br>
-<br> Help Page: https://forum.arduino.cc/t/calibrating-a-potentiometer/985210/6</br>`
+<br> Help Page: https://forum.arduino.cc/t/calibrating-a-potentiometer/985210/6</br>
  
