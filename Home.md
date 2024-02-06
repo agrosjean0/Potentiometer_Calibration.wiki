@@ -2,10 +2,10 @@ Welcome to the Potentiometer_Calibration wiki!
 # About this Project
 # Components Needed
 <ul>
-* Arduino Uno Rev3
+<li>* Arduino Uno Rev3</li>
 Optional (depending on what type of Potentiometer is being calculated):
-* 10k Linear Rotary Potentiometer
-* Linear Sliding Potentiometer
+<li>* 10k Linear Rotary Potentiometer</li>
+<li>* Linear Sliding Potentiometer</li>
 </ul>
 # How to Set Up Physical Circuit
 # How to Run/Compile Code
