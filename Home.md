@@ -18,4 +18,5 @@ Welcome to the Potentiometer_Calibration wiki!
 <br>What to order if I am going linear: ???</br>
 <br> Calibration Library for Arduino: <a href="https://www.arduino.cc/en/Tutorial/BuiltInExamples/Calibration">link</a></br>
 <br> Help Page: <a href="https://forum.arduino.cc/t/calibrating-a-potentiometer/985210/6">link</a></br>
+<br>Help with c in arduino: https://balau82.wordpress.com/2011/03/29/programming-arduino-uno-in-pure-c/</br>
  
