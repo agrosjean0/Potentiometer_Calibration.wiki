@@ -8,7 +8,7 @@ Welcome to the Potentiometer_Calibration wiki!
 <li>Linear Sliding Potentiometer</li>
 </ul>
 <h1>How to Set Up Physical Circuit</h1>
-<img src="https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png/TinkerCad_1.PNG" alt="Potentiometer Circuit Diagram for Arduino">
+<img src="https://github.com/agrosjean0/Potentiometer_Calibration/images/TinkerCad_1.PNG" alt="Potentiometer Circuit Diagram for Arduino">
 <h1>How to Run/Compile Code</h1>
 <h1>Demo</h1>
 <h1>Resources</h1>
