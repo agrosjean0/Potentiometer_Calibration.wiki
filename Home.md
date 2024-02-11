@@ -2,11 +2,11 @@ Welcome to the Potentiometer_Calibration wiki!
 <h1>About this Project</h1>
 <h1>Components Needed</h1>
 <ul style="padding-left: 10px;">
-<li>Arduino Uno Rev3</li>
-<li>LED (any color)</li>
-<li>220 Ohm Resistor</li>
-<li> Wires (As needed)</li>
-<li>Linear Potentiometer (type is optional):</li>
+<li>(1) Arduino Uno Rev3</li>
+<li>(1) LED</li>
+<li>(1) 220 Ohm Resistor</li>
+<li> Wires (as needed)</li>
+<li>(1) 10kOhm Linear Potentiometer</li>
 </ul>
 <h3>My Selected Potentiometers</h3>
 <ul>
