@@ -14,7 +14,7 @@ Welcome to the Potentiometer_Calibration wiki!
 [[https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/???|alt=ACP Linear Potentiometer]]
 <p>Part #: ???</p>
 <li>TT Electronics/BI Technologies 10kOhm 16mm Linear Rotary Potentiometer</li>
-[[https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/???|alt=TT Electronics Linear Potentiometer]]
+[[https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/P160KN2-4QC20B10K.jpg|alt=TT Electronics Linear Potentiometer]]
 <p>Part #: P160KN2-4QC20B10K</p>
 <li> Sliding Potentiometer</li>
 <h1>How to Set Up Physical Circuit</h1>
