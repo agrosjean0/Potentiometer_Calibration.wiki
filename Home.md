@@ -24,7 +24,7 @@ Welcome to the Potentiometer_Calibration wiki!
 <h1>Resources</h1>
 <h4> Datasheets for Rotary Potentiometers: </h4>
 <a href="https://www.tme.com/Document/a8800d4bf548c3723171950d7cc2898f/ACP_CA14-CE14.pdf"> ACP Carbon Potentiometer Datasheet</a>
-<a href="https://www.tme.com/us/en-us/details/ca14v-10k/single-turn-tht-trimmers/acp/ca14nv12-5-10ka2020/">TME Purchase Link</a>
+<br><a href="https://www.tme.com/us/en-us/details/ca14v-10k/single-turn-tht-trimmers/acp/ca14nv12-5-10ka2020/">TME Purchase Link</a></br>
 <br><a href="https://www.ttelectronics.com/TTElectronics/media/ProductFiles/Datasheet/P160.pdf">TT Electronics Potentiometer Datasheet</a></br>
 <br><a href=https://www.digikey.com/en/products/detail/tt-electronics-bi/P160KN2-4QC20B10K/2408887">Digikey Purchase Link</a></br>
 <h4> Datasheet for Sliding Potentiometer: </h4>
