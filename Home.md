@@ -8,6 +8,7 @@ Welcome to the Potentiometer_Calibration wiki!
 <li>Linear Sliding Potentiometer</li>
 </ul>
 <h1>How to Set Up Physical Circuit</h1>
+<img src="C:\Users\Alecea\Documents\ECE_484_B\Peripheral_Device_Project\TinkerCad_1.PNG">
 <h1>How to Run/Compile Code</h1>
 <h1>Demo</h1>
 <h1>Resources</h1>
