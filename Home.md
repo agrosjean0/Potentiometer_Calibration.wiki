@@ -2,6 +2,8 @@ Welcome to the Potentiometer_Calibration wiki!
 # About this Project
 The Potentiometer_Calibration library was created to simplify the code for precisely utilizing potentiometers to manually control a pulse width modulated signal from an Arduino REV3. This library gives users control over the range of the output PWM signal from the calibrate function which takes in the lower and upper limits of the PWM signal (given as percentage values 0-100%). The library increases precision by calibrating the potentiometers and gives users control over their PWM outputs through one simple function call. 
 
+After compilation, the calibration period is started as indicated by the on-board LED. During this time, the user has 10 seconds to adjust the potentiometer to its greatest position and least position until the on-board LED is no longer lit. This means the potentiometer has been calibrated and the user can move and adjust the PWM output for the LED/Servo using the potentiometer. 
+
 Low-level embedded systems programming for Arduino functionality such as timer, ADC, and PWM control is contained in the code of the calibration folder.
 # Components Needed
 
@@ -26,7 +28,7 @@ To prove the proper operation of the library for different types of potentiomete
 <li>TT Electronics/BI Technologies 10 kOhm 16mm Linear Rotary Potentiometer</li>
 <div>
 <img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/P160KN2-4QC20B10K.jpg" alt="TT Electronics Rotary Potentiometer" width="300" height="300">
-<img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/rotary_circuit_diagram.PNG" alt="Rotary Pot Circuit Diagram" width="400" height="300">
+<img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/rotary_circuit_diagram.PNG" alt="Rotary Pot Circuit Diagram" width="450" height="300">
 </div>
 
 [Rotary Potentiometer Datasheet](https://www.ttelectronics.com/TTElectronics/media/ProductFiles/Datasheet/P160.pdf)
@@ -38,7 +40,7 @@ To prove the proper operation of the library for different types of potentiomete
 <li> BOURNS 10 kOhm Linear Sliding Potentiometer</li>
 <div>
 <img src="https://m.media-amazon.com/images/I/71i+MQ8if-L._AC_SX679_.jpg" alt="BOURNS Sliding Potentiometers" width="300" height="300">
-<img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/sliding_circuit_diagram.PNG" alt="Sliding Pot Circuit Diagram" width="400" height="300">
+<img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/sliding_circuit_diagram.PNG" alt="Sliding Pot Circuit Diagram" width="450" height="300">
 </div>
 
 [Sliding Potentiometer Datasheet](https://m.media-amazon.com/images/I/81hZCCxvwSL._AC_SL1500_.jpg)
@@ -81,6 +83,31 @@ The wiring diagram for the micro servo used can be seen below. The signal for th
 <img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/servo_wiring.PNG" alt="Servo Wiring Diagram" width="400" height="150">
 
 # How to Run/Compile Code
+##### Pre-requisites
+You must have Python installed on your computer to run the compile_script.py file and the avr-gcc folder downloaded to your computer
+
+<ol>
+<li>Copy the GitHub project to your machine. </li>
+<li>Change the path_win_avr variable in the compile_script.py file to reflect the location of the avr-gcc bin file on your machine. An example is shown below.</li>
+
+![image](https://github.com/agrosjean0/Potentiometer_Calibration/assets/92696445/23285afe-d459-4ffa-9c8d-543ea243733f)
+
+<li>Edit the Test_Calibration.c file to utilize the calibrate function however you need. Or create your own file just make sure to have the following include statement.</li>
+
+![image](https://github.com/agrosjean0/Potentiometer_Calibration/assets/92696445/1be9499b-d47b-47e4-8768-62c87615cff2)
+
+<li>Navigate to the location of the compile_script file and the file you wish to compile</li>
+<li>Plug your Arduino and connected circuit to your laptop.</li>
+<li>Run the following command, changing the port and level of compilation if needed.</li>
+</ol>
+
+![image](https://github.com/agrosjean0/Potentiometer_Calibration/assets/92696445/5725b54c-3018-4ffe-a341-9386924556e2)
+After compilation, the calibration period is started as indicated by the on-board LED. During this time, the user has 10 seconds to adjust the potentiometer to its greatest and least position until the on-board LED is no longer lit. This means the potentiometer has been calibrated and the user can move and adjust the PWM output for the LED/Servo using the potentiometer. The results should be similar to that seen in the demo videos. 
+##### Notes
+If you use an analog pin other than A0 for reading the potentiometer values you MUST make changes in the Pin_Assignments.h file within the Calibration library. Details can be found on page 217 of the [Atmega 328P datasheet](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf)
+
+Similarly, if a pin other than pin 10 is selected for the PWM signal output you MUST make changes in the Pin_Assignments.h file within the Calibration library.
+
 # Demo
 All Demos can be found on the following playlist: [Potentiometer Calibration Demos](https://www.youtube.com/playlist?list=PLlx9cD3vwuPVJ5YDHjfAi0KiAGG4rIOXt). Individual videos can be selected from the options below. 
 ## Rotary Potentiometer
