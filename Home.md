@@ -51,9 +51,27 @@ To prove the proper operation of the library for different types of potentiomete
 PWM signals are used to control multiple devices. To test my code I utilized test setups for two forms of control: LED dimness control and micro servo position control. Both setups were tested using a rotary and sliding potentiometer and demos for all setups can be found in the demo section of the wiki. Please pay special attention to the wiring diagrams for the rotary potentiometer and sliding potentiometers. 
 
 ## LED Dimness Control
+The below images show the wiring setup for a circuit to control LED brightness using a rotary potentiometer in both TinkerCad and with actual components. 
 [[https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/LED_Setup.PNG|alt=TinkerCad test setup with Arduino and LED]]
+
+<div>
+<img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/Rotary_LED_setup1.png" alt="Physical Setup" width="500" height="400">
+<img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/Rotary_LED_setup2.png" alt="Physical Setup" width="500" height="400">
+</div>
+
+##### Note: Check the direction of the LED to make sure that the polarity is correct 
+##### Note: The sliding potentiometer has each of its pins numbered, ensure that the wiring is as follows: 
+##### 1 & 3 - GND or VCC (One must go to GND and the other to VCC, the order doesn't matter)
+##### 2 - Signal
+
+##### The following image reflects this principle (orange - GND, green - VCC, yellow - signal (A0))
+
+<img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/sliding_pot_wiring.png" alt="Sliding Potentiometer Wiring" width="500" height="400">
+
 ## Micro Servo Position Control
 [[https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/Servo_Setup.PNG|alt=TinkerCad test setup with Arduino and Micro Servo]]
+
+##### Note: The wiring 
 
 # How to Run/Compile Code
 # Demo
@@ -78,19 +96,11 @@ All Demos can be found on the following playlist: [Potentiometer Calibration Dem
 
 ## PWM Ranges other than 0%-100%
 
-<div style="display: flex; justify-content: center; align-items: center; margin-bottom: 20px;">
-  <div style="margin-right: 10px; text-align: center;">
-   
+<div>
+
 [![0%-50% PWM](https://img.youtube.com/vi/5EaoPqXJAck/0.jpg)](https://www.youtube.com/watch?v=5EaoPqXJAck)
-
-    <p style="text-align: center;">0%-50% PWM</p>
-  </div>
-  <div style="text-align: center;">
-
 [![50%-100% PWM](https://img.youtube.com/vi/NGW3rqlEjuw/0.jpg)](https://www.youtube.com/watch?v=NGW3rqlEjuw)
 
-    <p style="text-align: center;">50%-100% PWM</p>
-  </div>
 </div>
 
 # Resources
