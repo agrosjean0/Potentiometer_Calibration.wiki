@@ -4,28 +4,32 @@ Welcome to the Potentiometer_Calibration wiki!
 
 <ul style="padding-left: 10px;">
 <li>Arduino Uno Rev3 (1)</li>
-<li>LED (1)</li>
-<li>220 Ohm Resistor (1)</li>
+<li> Arduino Connector Cable </li
 <li> Wires (as needed)</li>
-<li>10kOhm Linear Potentiometer (1)</li>
+<li>10 kOhm Linear Potentiometer (1)</li>
+
+#### Optional (Depends on your application of the Library)
+
+<li>LED (1) & 220 Ohm Resistor (1) </li>
+<li>Servo Motor</li>
 </ul>
 
 ### My Selected Potentiometers
-
 <ul>
-<li> ACP 10kOhm Carbon Linear Rotary Potentiometer</li>
+<li>TT Electronics/BI Technologies 10 kOhm 16mm Linear Rotary Potentiometer</li>
 
-[[https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/???|alt=ACP Linear Potentiometer]]
+[[https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/P160KN2-4QC20B10K.jpg|alt=TT Electronics Rotary Potentiometer]]
 
-<p>Part #: CA14NV12,5</p>
-<li>TT Electronics/BI Technologies 10kOhm 16mm Linear Rotary Potentiometer</li>
-[[https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/P160KN2-4QC20B10K.jpg|alt=TT Electronics Linear Potentiometer]]
 <p>Part #: P160KN2-4QC20B10K</p>
-<li> Sliding Potentiometer</li>
+<li> BOURNS 10 kOhm Linear Sliding Potentiometer</li>
+
+<img src="https://m.media-amazon.com/images/I/71i+MQ8if-L._AC_SX679_.jpg" alt="BOURNS Sliding Potentiometers">
+
+<p>ASIN: B079ZP3LS5</p>
 
 # How to Set Up Physical Circuit
 
-[[https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/TinkerCad_1.PNG|alt=TinkerCad test setup with Arduino]]
+[[https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/LED_Setup.PNG|alt=TinkerCad test setup with Arduino and LED]]
 # How to Run/Compile Code
 # Demo
 # Resources
