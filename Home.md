@@ -1,10 +1,6 @@
 Welcome to the Potentiometer_Calibration wiki!
 # About this Project
-The Potentiometer_Calibration library was created to simplify the code for precisely utilizing potentiometers to manually control a pulse width modulated signal from an Arduino REV3. 
-
-WHY is pwm control important???
-
-why would you want manual control over pwm???
+The Potentiometer_Calibration library was created to simplify the code for precisely utilizing potentiometers to manually control a pulse width modulated signal from an Arduino REV3. This library gives users control over the range of the output PWM signal from the calibrate function which takes in the lower and upper limits of the PWM signal (given as percentage values 0-100%). The library increases precision by calibrating the potentiometers and gives users control over their PWM outputs through one simple function call. 
 
 Low-level embedded systems programming for Arduino functionality such as timer, ADC, and PWM control can be found inside the calibration folder of the code.
 # Components Needed
@@ -24,7 +20,7 @@ Low-level embedded systems programming for Arduino functionality such as timer, 
 </ul>
 
 ### My Selected Potentiometers
-To prove the proper operation of the library for different types of potentiometers, I tested the library using two types of potentiometers one rotary and one sliding. My selections can be seen below: 
+To prove the proper operation of the library for different types of potentiometers, I tested the library using two types of potentiometers one rotary and one sliding. My selections are listed below with purchasing links: 
 
 <ul>
 <li>TT Electronics/BI Technologies 10 kOhm 16mm Linear Rotary Potentiometer</li>
@@ -52,6 +48,8 @@ To prove the proper operation of the library for different types of potentiomete
 [Amazon Purchase Link](https://www.amazon.com/dp/B079ZP3LS5?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 
 # Circuit Diagrams / Project Setup
+PWM signals are used to control multiple devices. To test my code I utilized test setups for two forms of control: LED dimness control and micro servo position control. Both setups were tested using a rotary and sliding potentiometer and demos for all setups can be found in the demo section of the wiki. Please note the wiring diagrams for the rotary potentiometer and sliding potentiometers. 
+
 ## LED Dimness Control
 [[https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/LED_Setup.PNG|alt=TinkerCad test setup with Arduino and LED]]
 ## Micro Servo Position Control
@@ -59,20 +57,20 @@ To prove the proper operation of the library for different types of potentiomete
 
 # How to Run/Compile Code
 # Demo
+All Demos can be found on the following playlist: [Potentiometer Calibration Demos](https://www.youtube.com/playlist?list=PLlx9cD3vwuPVJ5YDHjfAi0KiAGG4rIOXt). Individual videos can be selected from the options below. 
+## Rotary Potentiometer
+[![Rotary Potentiometer Control of LED Brightness](https://img.youtube.com/vi/Wf9zo4ZQo1k/0.jpg)](https://www.youtube.com/watch?v=Wf9zo4ZQo1k)
+[![Rotary Potentiometer Control of Servo Position](https://img.youtube.com/vi/ZbgI3LqYXRM/0.jpg)](https://www.youtube.com/watch?v=ZbgI3LqYXRM)
+
+## Sliding Potentiometer
+[![Sliding Potentiometer Control of LED Brightness](https://img.youtube.com/vi/Gbt69026fcA/0.jpg)](https://www.youtube.com/watch?v=Gbt69026fcA)
+[![Sliding Potentiometer Control of Servo Position](https://img.youtube.com/vi/hF6T8E8j1Uo/0.jpg)](https://www.youtube.com/watch?v=hF6T8E8j1Uo)
+## PWM Ranges other than 0%-100%
+[![0%-50% PWM](https://img.youtube.com/vi/5EaoPqXJAck/0.jpg)](https://www.youtube.com/watch?v=5EaoPqXJAck)
+[![50%-100% PWM](https://img.youtube.com/vi/NGW3rqlEjuw/0.jpg)](https://www.youtube.com/watch?v=NGW3rqlEjuw)
 # Resources
-#### Datasheets for Rotary Potentiometers: 
-
-<a href="https://www.tme.com/Document/a8800d4bf548c3723171950d7cc2898f/ACP_CA14-CE14.pdf"> ACP Carbon Potentiometer Datasheet</a>
-<br><a href="https://www.tme.com/us/en-us/details/ca14v-10k/single-turn-tht-trimmers/acp/ca14nv12-5-10ka2020/">TME Purchase Link</a></br>
-<br><a href="https://www.ttelectronics.com/TTElectronics/media/ProductFiles/Datasheet/P160.pdf">TT Electronics Potentiometer Datasheet</a></br>
-<br><a href=https://www.digikey.com/en/products/detail/tt-electronics-bi/P160KN2-4QC20B10K/2408887">Digikey Purchase Link</a></br>
-
-#### Datasheet for Sliding Potentiometer: 
-
-<br>Sliding Potentiometer / Arduino Tutorial #23: <a href="https://www.youtube.com/watch?v=6Vo4VcylGMk">link</a></br>
-<br>What to Order if I am going logarithmic: <a href="https://www.amazon.com/dp/B01CZVZ16O/ref=sspa_dk_detail_1?psc=1&pd_rd_i=B01CZVZ16O&pd_rd_w=p8xgV&content-id=amzn1.sym.d81b167d-1f9e-48b6-87d8-8aa5e473ea8c&pf_rd_p=d81b167d-1f9e-48b6-87d8-8aa5e473ea8c&pf_rd_r=875HT4BQWBWX7EYTZDJJ&pd_rd_wg=rnJFj&pd_rd_r=6d6b26f0-cdfe-4aed-b54c-c79875f82509&s=hi&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM">link</a></br>
-<br>What to order if I am going linear: ???</br>
-<br> Calibration Library for Arduino: <a href="https://www.arduino.cc/en/Tutorial/BuiltInExamples/Calibration">link</a></br>
-<br> Help Page: <a href="https://forum.arduino.cc/t/calibrating-a-potentiometer/985210/6">link</a></br>
-<br>Help with c in arduino: https://balau82.wordpress.com/2011/03/29/programming-arduino-uno-in-pure-c/</br>
- 
+* [Details of Arduino Built-in Calibration Library](https://www.arduino.cc/en/Tutorial/BuiltInExamples/Calibration)
+* [Forum about Calibrating a Potentiometer](https://forum.arduino.cc/t/calibrating-a-potentiometer/985210/6)
+* [C in Arduino](https://balau82.wordpress.com/2011/03/29/programming-arduino-uno-in-pure-c/)
+* [Atmega 328P datasheet](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf)
+* [Timer Calculator](https://eleccelerator.com/avr-timer-calculator/)
