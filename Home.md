@@ -75,7 +75,9 @@ The below image shows the wiring setup for a circuit to control the micro servo 
 
 <img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/sliding_servo_setup.png" alt="Physical Setup" width="500" height="400">
 
-##### Note: The wiring diagram for the micro servo used can be seen below. The signal for the servo is the digital PWM pin 10 blue wire.  
+##### Notes
+The wiring diagram for the micro servo used can be seen below. The signal for the servo is the digital PWM pin 10 blue wire.  
+
 <img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/servo_wiring.PNG" alt="Servo Wiring Diagram" width="400" height="150">
 
 # How to Run/Compile Code
