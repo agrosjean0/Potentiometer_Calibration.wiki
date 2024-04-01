@@ -2,7 +2,7 @@ Welcome to the Potentiometer_Calibration wiki!
 # About this Project
 The Potentiometer_Calibration library was created to simplify the code for precisely utilizing potentiometers to manually control a pulse width modulated signal from an Arduino REV3. This library gives users control over the range of the output PWM signal from the calibrate function which takes in the lower and upper limits of the PWM signal (given as percentage values 0-100%). The library increases precision by calibrating the potentiometers and gives users control over their PWM outputs through one simple function call. 
 
-Low-level embedded systems programming for Arduino functionality such as timer, ADC, and PWM control can be found inside the calibration folder of the code.
+Low-level embedded systems programming for Arduino functionality such as timer, ADC, and PWM control is contained in the code of the calibration folder.
 # Components Needed
 
 <ul style="padding-left: 10px;">
