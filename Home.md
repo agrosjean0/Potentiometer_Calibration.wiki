@@ -55,8 +55,8 @@ The below images show the wiring setup for a circuit to control LED brightness u
 [[https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/LED_Setup.PNG|alt=TinkerCad test setup with Arduino and LED]]
 
 <div>
-<img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/Rotary_LED_setup1.png" alt="Physical Setup" width="500" height="400">
-<img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/Rotary_LED_setup2.png" alt="Physical Setup" width="500" height="400">
+<img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/Rotary_LED_setup1.png" alt="Physical Setup" width="400" height="300">
+<img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/Rotary_LED_setup2.png" alt="Physical Setup" width="400" height="300">
 </div>
 
 ##### Notes
