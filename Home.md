@@ -59,19 +59,24 @@ The below images show the wiring setup for a circuit to control LED brightness u
 <img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/Rotary_LED_setup2.png" alt="Physical Setup" width="500" height="400">
 </div>
 
-##### Note: Check the direction of the LED to make sure that the polarity is correct 
-##### Note: The sliding potentiometer has each of its pins numbered, ensure that the wiring is as follows: 
-##### 1 & 3 - GND or VCC (One must go to GND and the other to VCC, the order doesn't matter)
-##### 2 - Signal
-
-##### The following image reflects this principle (orange - GND, green - VCC, yellow - signal (A0))
+##### Notes
+- Check the direction of the LED to make sure that the polarity is correct 
+- The sliding potentiometer has each of its pins numbered, ensure that the wiring is as follows: 
+  1 - GND
+  2 - Signal
+  3 - VCC
+The following image reflects this principle:
 
 <img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/sliding_pot_wiring.png" alt="Sliding Potentiometer Wiring" width="500" height="400">
 
 ## Micro Servo Position Control
+The below image shows the wiring setup for a circuit to control the micro servo position using a rotary potentiometer in TinkerCad, as well as the physical setup with a sliding potentiometer. 
 [[https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/Servo_Setup.PNG|alt=TinkerCad test setup with Arduino and Micro Servo]]
 
-##### Note: The wiring 
+<img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/sliding_servo_setup.png" alt="Physical Setup" width="500" height="400">
+
+##### Note: The wiring diagram for the micro servo used can be seen below. The signal for the servo is the digital PWM pin 10 blue wire.  
+<img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/servo_wiring.PNG" alt="Servo Wiring Diagram" width="400" height="150">
 
 # How to Run/Compile Code
 # Demo
