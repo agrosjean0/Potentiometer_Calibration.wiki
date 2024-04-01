@@ -48,7 +48,7 @@ To prove the proper operation of the library for different types of potentiomete
 [Amazon Purchase Link](https://www.amazon.com/dp/B079ZP3LS5?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 
 # Circuit Diagrams / Project Setup
-PWM signals are used to control multiple devices. To test my code I utilized test setups for two forms of control: LED dimness control and micro servo position control. Both setups were tested using a rotary and sliding potentiometer and demos for all setups can be found in the demo section of the wiki. Please note the wiring diagrams for the rotary potentiometer and sliding potentiometers. 
+PWM signals are used to control multiple devices. To test my code I utilized test setups for two forms of control: LED dimness control and micro servo position control. Both setups were tested using a rotary and sliding potentiometer and demos for all setups can be found in the demo section of the wiki. Please pay special attention to the wiring diagrams for the rotary potentiometer and sliding potentiometers. 
 
 ## LED Dimness Control
 [[https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/LED_Setup.PNG|alt=TinkerCad test setup with Arduino and LED]]
@@ -59,15 +59,40 @@ PWM signals are used to control multiple devices. To test my code I utilized tes
 # Demo
 All Demos can be found on the following playlist: [Potentiometer Calibration Demos](https://www.youtube.com/playlist?list=PLlx9cD3vwuPVJ5YDHjfAi0KiAGG4rIOXt). Individual videos can be selected from the options below. 
 ## Rotary Potentiometer
+
+<div> 
+
 [![Rotary Potentiometer Control of LED Brightness](https://img.youtube.com/vi/Wf9zo4ZQo1k/0.jpg)](https://www.youtube.com/watch?v=Wf9zo4ZQo1k)
 [![Rotary Potentiometer Control of Servo Position](https://img.youtube.com/vi/ZbgI3LqYXRM/0.jpg)](https://www.youtube.com/watch?v=ZbgI3LqYXRM)
 
+</div>
+
 ## Sliding Potentiometer
+
+<div> 
+
 [![Sliding Potentiometer Control of LED Brightness](https://img.youtube.com/vi/Gbt69026fcA/0.jpg)](https://www.youtube.com/watch?v=Gbt69026fcA)
 [![Sliding Potentiometer Control of Servo Position](https://img.youtube.com/vi/hF6T8E8j1Uo/0.jpg)](https://www.youtube.com/watch?v=hF6T8E8j1Uo)
+
+</div>
+
 ## PWM Ranges other than 0%-100%
+
+<div style="display: flex; justify-content: center; align-items: center; margin-bottom: 20px;">
+  <div style="margin-right: 10px; text-align: center;">
+   
 [![0%-50% PWM](https://img.youtube.com/vi/5EaoPqXJAck/0.jpg)](https://www.youtube.com/watch?v=5EaoPqXJAck)
+
+    <p style="text-align: center;">0%-50% PWM</p>
+  </div>
+  <div style="text-align: center;">
+
 [![50%-100% PWM](https://img.youtube.com/vi/NGW3rqlEjuw/0.jpg)](https://www.youtube.com/watch?v=NGW3rqlEjuw)
+
+    <p style="text-align: center;">50%-100% PWM</p>
+  </div>
+</div>
+
 # Resources
 * [Details of Arduino Built-in Calibration Library](https://www.arduino.cc/en/Tutorial/BuiltInExamples/Calibration)
 * [Forum about Calibrating a Potentiometer](https://forum.arduino.cc/t/calibrating-a-potentiometer/985210/6)
