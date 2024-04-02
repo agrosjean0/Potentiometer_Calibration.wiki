@@ -63,10 +63,10 @@ The below images show the wiring setup for a circuit to control LED brightness u
 
 ##### Notes
 - Check the direction of the LED to make sure that the polarity is correct 
-- The sliding potentiometer has each of its pins numbered, ensure that the wiring is as follows: 
-  1 - GND
-  2 - Signal
-  3 - VCC
+- The sliding potentiometer has each of its pins numbered, ensure that the wiring is as follows: <br>
+  1 - GND <br>
+  2 - Signal <br>
+  3 - VCC <br>
 The following image reflects this principle:
 
 <img src="https://github.com/agrosjean0/Potentiometer_Calibration/blob/main/Images/sliding_pot_wiring.png" alt="Sliding Potentiometer Wiring" width="500" height="400">
