@@ -9,7 +9,7 @@ Low-level embedded systems programming for Arduino functionality such as timer, 
 
 <ul style="padding-left: 10px;">
 <li>Arduino Uno Rev3 (1)</li>
-<li> Arduino Connector Cable (1)</li>
+<li> Arduino USB Connector Cable (1)</li>
 <li>10 kOhm Linear Potentiometer (1)</li>
 <li> Wires (as needed)</li>
 
