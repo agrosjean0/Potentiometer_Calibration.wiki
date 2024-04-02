@@ -22,7 +22,7 @@ Low-level embedded systems programming for Arduino functionality such as timer, 
 </ul>
 
 ### My Selected Potentiometers
-To prove the proper operation of the library for different types of potentiometers, I tested the library using two types of potentiometers one rotary and one sliding. My selections are listed below with purchasing links: 
+To prove the proper operation of the library for different types of potentiometers, I tested the library using two types of linear potentiometers one rotary and one sliding. My selections are listed below with purchasing links: 
 
 <ul>
 <li>TT Electronics/BI Technologies 10 kOhm 16mm Linear Rotary Potentiometer</li>
